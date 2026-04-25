@@ -97,7 +97,7 @@ pip3 install reportlab
 
 ### Missing modules (browser_parser / report_generator)
 
-Ensure all project files are present in the same directory as gui.py.
+Ensure all project files are present in the same directory as main.py.
 
 ### No scan results appearing
 
