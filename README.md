@@ -1,6 +1,6 @@
-# credhound | Credential Forensics Suite
+# credhound
 
-## 1. Tool Overview
+## Tool Overview
 
 credhound is a PyQt5-based forensic analysis tool designed for authorized security auditing and local system inspection. It scans files and directories for potentially sensitive patterns such as emails, tokens, API keys, hashes, and other exposed secrets.
 
@@ -8,7 +8,7 @@ The tool also includes modules for analyzing browser-related artifacts and gener
 
 ---
 
-## 2. Installation Instructions
+## Installation Instructions
 
 1. Clone or download the project folder.
 2. Ensure Python 3.8+ is installed.
@@ -21,7 +21,7 @@ pip install -r requirements.txt
 
 ---
 
-## 3. Dependencies and Prerequisites
+## Dependencies and Prerequisites
 
 ### Required Python Packages:
 
@@ -46,7 +46,7 @@ Ensure all project files are present before execution.
 
 ---
 
-## 4. Execution Steps
+## Execution Steps
 
 1. Navigate to the project directory:
 
@@ -69,9 +69,8 @@ python gui.py
 
 ---
 
-## 5. Platform Compatibility
+## Platform Compatibility
 
-* Windows 10 / 11 (Recommended)
 * Linux distributions (Kali, Ubuntu, etc.)
 * macOS (with PyQt5 support)
 
@@ -82,7 +81,7 @@ Notes:
 
 ---
 
-## 6. Troubleshooting
+## Troubleshooting
 
 ### PyQt5 not found
 
