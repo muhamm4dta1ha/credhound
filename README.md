@@ -35,7 +35,7 @@ pip install -r requirements.txt
 
 ### Standard Library Modules Used:
 
-* os, re, glob, json, sys, datetime, threading
+* os, re, glob, json, sys, datetime, report
 
 ### Additional Modules (Project-specific):
 
@@ -51,13 +51,13 @@ Ensure all project files are present before execution.
 1. Navigate to the project directory:
 
 ```bash
-cd project_folder
+cd credhound
 ```
 
 2. Run the GUI application:
 
 ```bash
-python gui.py
+python main.py
 ```
 
 3. Inside the application:
