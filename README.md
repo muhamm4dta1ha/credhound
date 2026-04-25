@@ -86,13 +86,13 @@ Notes:
 ### PyQt5 not found
 
 ```bash
-pip install PyQt5
+pip3 install PyQt5
 ```
 
 ### reportlab errors
 
 ```bash
-pip install reportlab
+pip3 install reportlab
 ```
 
 ### Missing modules (browser_parser / report_generator)
