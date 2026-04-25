@@ -77,7 +77,7 @@ python main.py
 Notes:
 
 * Some browser artifact paths may differ depending on the operating system.
-* Administrator/root privileges may be required for full system scanning.
+* sudo privileges may be required for full system scanning.
 
 ---
 
